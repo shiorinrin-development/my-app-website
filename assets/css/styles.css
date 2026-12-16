@@ -803,6 +803,48 @@ a.button:hover {
     font-size: 0.82rem;
 }
 
+.legal-language-nav {
+    margin-top: 1.5rem;
+}
+
+.legal-language-nav p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.88rem;
+}
+
+.legal-language-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0.75rem 0 0;
+    padding: 0;
+    gap: 0.5rem;
+    list-style: none;
+}
+
+.legal-language-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.45rem 0.75rem;
+    color: var(--action-blue);
+    background: var(--brand-blue-soft);
+    border-radius: 0.5rem;
+    font-size: 0.9rem;
+    text-decoration: underline;
+    text-underline-offset: 0.2rem;
+}
+
+.legal-language-nav a:hover {
+    color: var(--brand-blue-deep);
+}
+
+.privacy-notice + .privacy-notice {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+}
+
 .legal-document__body {
     padding-top: clamp(2rem, 5vw, 3.5rem);
 }
