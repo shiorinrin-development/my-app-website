@@ -969,6 +969,15 @@ a.button:hover {
     color: var(--text-secondary);
 }
 
+.legal-table td:first-child {
+    min-width: 10rem;
+}
+
+.legal-table td:nth-child(2) {
+    min-width: 8rem;
+    overflow-wrap: normal;
+}
+
 .legal-table tbody tr:last-child td {
     border-bottom: 0;
 }
