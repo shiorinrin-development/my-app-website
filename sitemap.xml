@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://simpleflowapps.com/</loc>
-        <lastmod>2026-11-15</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://simpleflowapps.com/privacy/</loc>
-        <lastmod>2026-12-24</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://simpleflowapps.com/terms/</loc>
@@ -18,10 +18,14 @@
     </url>
     <url>
         <loc>https://simpleflowapps.com/external-transmission/</loc>
-        <lastmod>2026-12-24</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://simpleflowapps.com/operator/</loc>
-        <lastmod>2026-11-15</lastmod>
+        <lastmod>2026-12-25</lastmod>
+    </url>
+    <url>
+        <loc>https://simpleflowapps.com/torisetsu-link/privacy/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
 </urlset>
